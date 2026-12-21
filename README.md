@@ -6,6 +6,12 @@
 
 **試玩版內容**：第一章、間章、第二章。完整版仍在製作中，畫面與內容日後可能變動。
 
+## 預告片
+
+[![觀看預告片（YouTube）](cover.jpg)](https://youtu.be/FN1_4IfXnr0)
+
+▶ [在 YouTube 觀看預告片](https://youtu.be/FN1_4IfXnr0)（61 秒，全部為遊戲實機畫面）
+
 ## 下載與遊玩
 
 1. 到本頁右側的 **Releases**，下載 `Distortion_Demo_v1_Windows.zip`（約 690 MB）。
