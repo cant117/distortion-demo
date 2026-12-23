@@ -21,6 +21,15 @@
 - 需要 Windows 10／11（64 位元），建議使用獨立顯示卡。
 - 遊戲沒有數位簽章，Windows 可能顯示「Windows 已保護您的電腦」：按「其他資訊」→「仍要執行」即可。
 
+## UE5 專案檔
+
+想看藍圖與關卡，可以到 **Releases** 下載 `Distortion_Demo_v1_UE58_Project.zip`（約 310 MB）。
+
+- 引擎：Unreal Engine 5.8
+- 解壓縮後開啟 `distortion.uproject`，第一次開啟需要等著色器編譯。
+- 啟動關卡：`/Game/Maps/L_MainMenu`，按 Play 開始。
+- 外掛：Paper2D、Enhanced Input（引擎內建，預設啟用）。
+
 ## 操作
 
 | 按鍵 | 動作 |
