@@ -14,7 +14,7 @@
 
 ## 下載與遊玩
 
-1. 到本頁右側的 **Releases**，下載 `Distortion_Demo_v1_Windows.zip`（約 690 MB）。
+1. 到本頁右側的 **Releases**，下載 `Distortion_Demo_v1_Windows.zip`（約 760 MB）。
 2. 解壓縮到任意資料夾。
 3. 執行 `Windows/distortion.exe`。
 
@@ -23,7 +23,7 @@
 
 ## UE5 專案檔
 
-想看藍圖與關卡，可以到 **Releases** 下載 `Distortion_Demo_v1_UE58_Project.zip`（約 310 MB）。
+想看藍圖與關卡，可以到 **Releases** 下載 `Distortion_Demo_v1_UE58_Project.zip`（約 380 MB）。
 
 - 引擎：Unreal Engine 5.8
 - 解壓縮後開啟 `distortion.uproject`，第一次開啟需要等著色器編譯。
