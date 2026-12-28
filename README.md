@@ -8,9 +8,9 @@
 
 ## 預告片
 
-[![觀看預告片（YouTube）](cover.jpg)](https://youtu.be/FN1_4IfXnr0)
+[![觀看預告片（YouTube）](cover.jpg)](https://youtu.be/wb2qM_oiBFc)
 
-▶ [在 YouTube 觀看預告片](https://youtu.be/FN1_4IfXnr0)（61 秒，全部為遊戲實機畫面）
+▶ [在 YouTube 觀看預告片](https://youtu.be/wb2qM_oiBFc)（68 秒，全部為遊戲實機畫面）
 
 ## 下載與遊玩
 
