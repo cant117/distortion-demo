@@ -1,10 +1,10 @@
-# 失真 Distortion｜試玩版
+# 失真 Distortion
 
 一個灰暗、安靜的 2D 解謎冒險。
 
 女孩醒來時，手裡只有一把剪刀和一團金線。她要在夢一樣的世界裡躲開黑暗中巡查的身影，也要躲開那道會找到她的光。每一條線，都要她自己決定：剪斷，還是縫好。
 
-**試玩版內容**：第一章、間章、第二章。完整版仍在製作中，畫面與內容日後可能變動。
+**內容**：三個章節、終章，和三種結局。怎麼走，看你剪斷了什麼、縫好了什麼。
 
 ## 預告片
 
@@ -14,16 +14,16 @@
 
 ## 下載與遊玩
 
-1. 到本頁右側的 **Releases**，下載 `Distortion_Demo_v1_Windows.zip`（約 790 MB）。
+1. 到本頁右側的 **Releases**，下載 `Distortion_Windows.zip`（約 1.1 GB）。
 2. 解壓縮到任意資料夾。
-3. 執行 `Windows/distortion.exe`。
+3. 執行 `Distortion/distortion.exe`。
 
 - 需要 Windows 10／11（64 位元），建議使用獨立顯示卡。
 - 遊戲沒有數位簽章，Windows 可能顯示「Windows 已保護您的電腦」：按「其他資訊」→「仍要執行」即可。
 
 ## UE5 專案檔
 
-想看藍圖與關卡，可以到 **Releases** 下載 `Distortion_Demo_v1_UE58_Project.zip`（約 435 MB）。
+想看藍圖與關卡，可以到 **Releases** 下載 `Distortion_Demo_v1_UE58_Project.zip`（約 435 MB，較早的專案檔，只有前兩章）。
 
 - 引擎：Unreal Engine 5.8
 - 解壓縮後開啟 `distortion.uproject`，第一次開啟需要等著色器編譯。
@@ -42,5 +42,6 @@
 | J | 剪 |
 | K（按住） | 縫 |
 | F | 使用機關 |
+| Enter | 下一句；按住可以跳過動畫 |
 
 主選單的「操作說明」也可以隨時查看。
