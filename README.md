@@ -14,12 +14,14 @@
 
 ## 下載與遊玩
 
-1. 到本頁右側的 **Releases**，下載 `Distortion_Windows.zip`（約 1.1 GB）。
-2. 解壓縮到任意資料夾。
-3. 執行 `Distortion/distortion.exe`。
+1. 到本頁右側的 **Releases**，下載 `Distortion_Setup.exe`（約 1.2 GB）。
+2. 執行安裝檔，照畫面按「下一步」。
+3. 從桌面或開始功能表的「失真 Distortion」開始玩。
 
+- 不想安裝的話，下載 `Distortion_Windows.zip`，解壓縮後執行 `Distortion/distortion.exe`。如果開不起來，請改用安裝檔，它會補上需要的微軟元件（VC++）。
+- 不玩了可以從 Windows 的「設定」→「應用程式」移除。
 - 需要 Windows 10／11（64 位元），建議使用獨立顯示卡。
-- 遊戲沒有數位簽章，Windows 可能顯示「Windows 已保護您的電腦」：按「其他資訊」→「仍要執行」即可。
+- 安裝檔和遊戲沒有數位簽章，Windows 可能顯示「Windows 已保護您的電腦」：按「其他資訊」→「仍要執行」即可。
 
 ## UE5 專案檔
 
